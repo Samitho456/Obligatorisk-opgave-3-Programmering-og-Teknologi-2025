@@ -1,0 +1,17 @@
+body {
+  margin: 0px;
+  overflow-x: hidden;
+}
+
+.header {
+  background-color: #fff387;
+}
+
+.footer {
+  background-color: #fff387;
+}
+
+.footer p {
+  font-size: 90%;
+  margin: 20px;
+}
